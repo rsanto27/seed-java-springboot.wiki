@@ -1,0 +1,1 @@
+![Structure Aproach](https://github.com/rsanto27/seed-java-springboot/wiki/Data-Model)
